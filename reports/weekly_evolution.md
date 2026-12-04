@@ -25,7 +25,7 @@ Weekly aggregation of Texas Stock Exchange (F) trading activity.
 | 2026-11-09 to 2026-11-13 | 5 | 168.51m | 33.70m | $5.44bn | 1.15m | 0.178% | 0.366% | -13.9% | 24.5% | 26.9% | 48.7% |
 | 2026-11-16 to 2026-11-20 | 5 | 219.70m | 43.94m | $7.25bn | 1.29m | 0.212% | 0.416% | +30.4% | 21.2% | 31.3% | 47.6% |
 | 2026-11-23 to 2026-11-27 | 4 | 143.07m | 35.77m | $4.82bn | 909.0k | 0.187% | 0.366% | -18.6% | 21.7% | 29.9% | 48.3% |
-| 2026-11-30 to 2026-12-02 | 3 | 128.55m | 42.85m | $3.28bn | 635.5k | 0.211% | 0.423% | +19.8% | 20.4% | 23.5% | 56.2% |
+| 2026-11-30 to 2026-12-03 | 4 | 176.44m | 44.11m | $4.54bn | 886.0k | 0.214% | 0.434% | +23.3% | 20.0% | 23.0% | 56.9% |
 
 **Definitions:** Consolidated market share uses total U.S. consolidated reported volume, matching Cboe's published market-share convention. Exchange-only share excludes FINRA/TRF off-exchange volume and compares TXSE only with exchange-matched volume.
 
