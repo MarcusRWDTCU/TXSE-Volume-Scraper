@@ -1,6 +1,6 @@
 # TXSE | Volume build-up und Trading Behavior
 
-Datenstand: 2026-12-21. News separat mit Recherche-Stichtag. Quelle: Cboe Exchange, Inc.
+Datenstand: 2026-12-22. News separat mit Recherche-Stichtag. Quelle: Cboe Exchange, Inc.
 
 ![ORC TXSE Dashboard](charts/txse_dashboard.png)
 
@@ -8,18 +8,18 @@ Datenstand: 2026-12-21. News separat mit Recherche-Stichtag. Quelle: Cboe Exchan
 
 | Kennzahl | Vorherige 5 Sessions | Letzte 5 Sessions | Veränderung |
 |---|---:|---:|---:|
-| Stück / Tag | 36.66 Mio. | 43.56 Mio. | +18.80% |
-| USD / Tag | 1,398.64 Mio. | 1,358.86 Mio. | -2.84% |
-| Abschlüsse / Tag | 238,847.40 | 215,640.20 | -9.72% |
-| Stück / Abschluss | 153.50 | 201.99 | +31.59% |
-| USD / Stück | 38.15 | 31.20 | -18.22% |
-| US-Marktanteil | 0.1920% | 0.2044% | +1.24 bp |
+| Stück / Tag | 38.80 Mio. | 44.40 Mio. | +14.43% |
+| USD / Tag | 1,488.48 Mio. | 1,222.79 Mio. | -17.85% |
+| Abschlüsse / Tag | 243,653.40 | 197,342.60 | -19.01% |
+| Stück / Abschluss | 159.24 | 224.97 | +41.28% |
+| USD / Stück | 38.36 | 27.54 | -28.21% |
+| US-Marktanteil | 0.1977% | 0.2143% | +1.66 bp |
 
-Fenster: 2026-12-08 bis 2026-12-14 und 2026-12-15 bis 2026-12-21. Quotienten werden aus Summen berechnet, nicht als ungewichtete Tagesmittel.
+Fenster: 2026-12-09 bis 2026-12-15 und 2026-12-16 bis 2026-12-22. Quotienten werden aus Summen berechnet, nicht als ungewichtete Tagesmittel.
 
 ## Aufbau gegenüber der August-Basis
 
-Gegenüber 17.–28.08. (10 Sessions) stieg ADV um 271.4%, Dollarumsatz pro Tag um 351.6% und Abschlüsse pro Tag um 254.1%. Stück je Abschluss veränderten sich von 192.5 auf 202.0. Der gewichtete US-Anteil stieg von 0.0754% auf 0.2044%. Das Wachstum geht damit über einen bloßen Anstieg des gesamten US-Handels hinaus.
+Gegenüber 17.–28.08. (10 Sessions) stieg ADV um 278.6%, Dollarumsatz pro Tag um 306.4% und Abschlüsse pro Tag um 224.0%. Stück je Abschluss veränderten sich von 192.5 auf 225.0. Der gewichtete US-Anteil stieg von 0.0754% auf 0.2143%. Das Wachstum geht damit über einen bloßen Anstieg des gesamten US-Handels hinaus.
 
 ## Auffällige Tage und Mixwechsel
 
@@ -30,17 +30,17 @@ Gegenüber 17.–28.08. (10 Sessions) stieg ADV um 271.4%, Dollarumsatz pro Tag 
 | 2026-08-10 | 7.64 | 238.00 | 39,075 | 22.1% | 50.1% | 195.5 |
 | 2026-08-12 | 20.20 | 390.23 | 128,494 | 8.7% | 57.2% | 157.2 |
 | 2026-09-14 | 20.04 | 683.55 | 171,848 | 17.3% | 54.6% | 116.6 |
-| 2026-12-21 | 37.90 | 910.35 | 167,981 | 20.4% | 52.1% | 225.6 |
+| 2026-12-22 | 47.63 | 785.34 | 158,155 | 17.0% | 55.4% | 301.2 |
 
 Die Spitze Ende Juli/Anfang August ist Tape-B-lastig. Tape B ist ein Listing-Universum und kein reiner ETF-Nachweis. Ein niedrigerer aggregierter USD/Stück-Wert und größere Ausführungen erklären, warum Stückzahl allein die wirtschaftliche Größe verzerrt. Einzelne Namen oder Auslöser sind aus diesen Aggregaten nicht bestimmbar.
 
-In den letzten fünf Sessions entfallen 47.8% der Stückzahl auf Tape C. Das ist TXSE-Handel in Nasdaq-gelisteten Wertpapieren, nicht Nasdaqs eigener Ausführungsmarktanteil. Mehr kleinere Ausführungen sind mit stärker fragmentiertem Routing vereinbar; eine Zuordnung zu HFT, Retail oder institutioneller Akkumulation ist damit nicht belegt.
+In den letzten fünf Sessions entfallen 49.3% der Stückzahl auf Tape C. Das ist TXSE-Handel in Nasdaq-gelisteten Wertpapieren, nicht Nasdaqs eigener Ausführungsmarktanteil. Mehr kleinere Ausführungen sind mit stärker fragmentiertem Routing vereinbar; eine Zuordnung zu HFT, Retail oder institutioneller Akkumulation ist damit nicht belegt.
 
 ## Statistischer Anomalie-Screen
 
 Robuster z-Wert = 0,67448975 × (Beobachtung − Median der vorangehenden 20 Sessions) / MAD. Der aktuelle Tag ist von der Referenz ausgeschlossen. Schwelle: |z| > 3,5 in mindestens einer der fünf Kennzahlen. Bei weniger als 20 Vorgängern oder MAD=0 bleibt der Wert leer. Das ist ein deskriptiver Screen in einer jungen, nichtstationären Zeitreihe, kein Manipulationsnachweis.
 
-Markierte Tage: 2026-08-07, 2026-09-01, 2026-09-02, 2026-09-24, 2026-09-25, 2026-09-28, 2026-10-15, 2026-11-04, 2026-11-05, 2026-11-19, 2026-11-20, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-18. Alle Werte stehen in `data/txse_anomalies.csv`.
+Markierte Tage: 2026-08-07, 2026-09-01, 2026-09-02, 2026-09-24, 2026-09-25, 2026-09-28, 2026-10-15, 2026-11-04, 2026-11-05, 2026-11-19, 2026-11-20, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-18, 2026-12-22. Alle Werte stehen in `data/txse_anomalies.csv`.
 
 ## Grenzen und nächste Messpunkte
 
@@ -58,4 +58,4 @@ Markierte Tage: 2026-08-07, 2026-09-01, 2026-09-02, 2026-09-24, 2026-09-25, 2026
 
 ## Größenordnung gegenüber Nasdaq (Q)
 
-NASDAQ (Q) erreicht im gleichen 5-Session-Fenster 3.353 Mrd. Stück und 249.59 Mrd. USD pro Tag. TXSE entspricht 1.30% dieses Stückvolumens und 0.54% dieses Dollarumsatzes. Verglichen wird die einzelne Nasdaq-Börse Q, nicht die gesamte Nasdaq-Gruppe und nicht das Listing-Universum Tape C.
+NASDAQ (Q) erreicht im gleichen 5-Session-Fenster 3.296 Mrd. Stück und 247.69 Mrd. USD pro Tag. TXSE entspricht 1.35% dieses Stückvolumens und 0.49% dieses Dollarumsatzes. Verglichen wird die einzelne Nasdaq-Börse Q, nicht die gesamte Nasdaq-Gruppe und nicht das Listing-Universum Tape C.
