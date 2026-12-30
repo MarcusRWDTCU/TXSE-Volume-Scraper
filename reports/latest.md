@@ -1,18 +1,17 @@
 # TXSE Volume Analysis
 
-**Period:** 2026-12-22 to 2026-12-28 (4 trading days)
+**Period:** 2026-12-23 to 2026-12-28 (3 trading days)
 
 ## Executive summary
 
-TXSE matched **199.30m shares** representing **$2.30bn notional** across **533,424 trades**.
-Average daily volume was **49.82m shares** and average daily notional was **$573.98m**. Period-weighted U.S. market share was **0.341%**.
-Peak volume was **2026-12-24** at **58.18m shares**. First-to-last volume change: **-0.7%**.
+TXSE matched **151.67m shares** representing **$1.51bn notional** across **375,269 trades**.
+Average daily volume was **50.56m shares** and average daily notional was **$503.53m**. Period-weighted U.S. market share was **0.365%**.
+Peak volume was **2026-12-24** at **58.18m shares**. First-to-last volume change: **+2.4%**.
 
 ## Daily detail
 
 | Date | Shares | Notional | Trades | Mkt share | $/share | Shares/trade |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12-22 | 47.63m | $785.34m | 158,155 | 0.281% | $16.49 | 301.2 |
 | 2026-12-23 | 46.18m | $626.65m | 149,220 | 0.304% | $13.57 | 309.5 |
 | 2026-12-24 | 58.18m | $357.31m | 90,044 | 0.529% | $6.14 | 646.2 |
 | 2026-12-28 | 47.31m | $526.63m | 136,005 | 0.308% | $11.13 | 347.8 |
@@ -21,9 +20,9 @@ Peak volume was **2026-12-24** at **58.18m shares**. First-to-last volume change
 
 | Tape | Shares | Share of TXSE volume | Notional |
 |---|---:|---:|---:|
-| A | 42.57m | 21.4% | $383.39m |
-| B | 24.48m | 12.3% | $1.01bn |
-| C | 132.24m | 66.4% | $903.61m |
+| A | 29.44m | 19.4% | $253.99m |
+| B | 16.38m | 10.8% | $676.87m |
+| C | 105.86m | 69.8% | $579.73m |
 
 ## Interpretation
 
